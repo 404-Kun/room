@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROOM 404</title>
+
+<style>
+body {
+    background: #080808;
+    color: #999;
+    font-family: serif;
+    text-align: center;
+    padding-top: 20vh;
+    letter-spacing: 4px;
+}
+h1 {
+    color: #883333;
+    text-shadow: 0 0 20px #660000;
+    animation: breathe 5s infinite;
+}
+button {
+    background: #111;
+    border: 1px solid #553333;
+    color: #999;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+@keyframes breathe {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>ROOM 404</h1>
+<p id="message">這是一個不存在的房間。</p>
+<button onclick="enter()">進入房間</button>
+
+<script>
+function enter() {
+    document.getElementById("message").textContent =
+        "奇怪……這扇門剛才是開著的嗎？";
+}
+</script>
+
+</body>
+</html>
